@@ -15,5 +15,12 @@ public class DailyPlan{
         System.out.println("Daily Study Hours: " + hours);
         System.out.println("Is Today Holiday: " + isHoliday);
         System.out.println("Gender: " + gender);
+
+        double dailyHours = 2.5;
+
+        double weeklyHours = dailyHours * 7;
+
+        System.out.println("Daily Study Hours: " + dailyHours);
+        System.out.println("Weekly Study Hours: " + weeklyHours);
     }
 }
