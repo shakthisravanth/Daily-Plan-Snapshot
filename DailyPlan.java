@@ -1,9 +1,8 @@
-    // Create a class named DailyPlan
+public class DailyPlan{
+    public static void main(String[] args){
+        System.out.println("Welcome to Daily Study Planner");
+        String name = "Shakthi";
+        System.out.println("Student Name: " + name);
 
-    // Create the main method
-
-    // Print a welcome message for Daily Study Planner
-
-    // Create a String variable to store student name
-
-    // Print the student name using concatenation
+    }
+}
